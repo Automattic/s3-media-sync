@@ -8,6 +8,8 @@ on:
     paths:
       - '**.php'
       - 'composer.json'
+      - 'package.json'
+      - 'package-lock.json'
       - 'phpunit.xml.dist'
       - '.wp-env.json'
       - '.github/workflows/integrations.yml'
@@ -18,6 +20,8 @@ on:
     paths:
       - '**.php'
       - 'composer.json'
+      - 'package.json'
+      - 'package-lock.json'
       - 'phpunit.xml.dist'
       - '.wp-env.json'
       - '.github/workflows/integrations.yml'
